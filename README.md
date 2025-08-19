@@ -1,6 +1,6 @@
 The backend for the Airbnb Clone project is designed to provide a robust and scalable foundation for managing user interactions, property listings, bookings, and payments. This backend will support various functionalities required to mimic the core features of Airbnb, ensuring a smooth experience for users and hosts.
 
-# TEAM ROLES
+# Team Roles
 
 Backend Developer:
 
@@ -14,7 +14,7 @@ QA Engineer:
 
 Ensures the backend functionalities are thoroughly tested and meet quality standards.The job of a quality assurance engineer is to verify whether an application meets the requirements both functional and non-functional. Functional requirements define what an application should do, while non-functional requirements specify how it should do that. To verify both, QA specialists run various checks, followed by analyzing the test results and reporting on the application quality.
 
-## TECHNOLOGY STACK
+## Technology Stack
 
 Django: A high-level Python web framework used for building the RESTful API.
 
@@ -30,7 +30,7 @@ Redis: Used for caching and session management.
 
 Docker: Containerization tool for consistent development and deployment environments.
 
-### DATABASE DESIGN
+### Database Design
 
 User Authentication
 
@@ -52,7 +52,7 @@ Review System
 
 Features: Post and manage reviews for properties.
 
-### FEATURE BREAKDOWN
+### Feature Breakdown
 
 - **User Authentication:** Users can sign up, log in, and log out securely. Passwords are hashed for security.
 
@@ -68,7 +68,7 @@ Features: Post and manage reviews for properties.
 
 - **Responsive Design:** The application is designed to be responsive and work seamlessly across different devices.
 
-### CI/CD PIPELINE OVERVIEW
+### CI/CD Pipeline
 
 A CI/CD pipeline is an automated workflow designed to streamline the software delivery process, encompassing Continuous Integration (CI) and Continuous Delivery/Deployment (CD). Continuous Integration involves frequently merging code changes into a central repository and automatically running tests to detect issues early. Continuous Delivery automates the release of validated code to various environments, while Continuous Deployment takes this a step further by automatically deploying to production.
 
